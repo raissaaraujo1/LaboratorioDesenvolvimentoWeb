@@ -1,0 +1,10 @@
+1. cd Backend para entar no projeto
+2. npm install para instalar dependências
+3. npm start para startar as dependêcias
+
+POSTMAN
+1.  Adicionar uma nova collection
+2. dentro da collection adicionar uma nova request POST Create
+3. Dentro da collection ToDo, inserir uma nova váriavel URL com o valor de http://localhost:5000 (salvar)
+4. Dentro do request POST adicionar em body no tipo Raw e JSON uma nova tarefa (salvar)
+5. Clicar em Send
